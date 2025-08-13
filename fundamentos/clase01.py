@@ -25,6 +25,7 @@ edad = int(input ("ingresa tu edad: "))
 altura = float(input("Ingresa tu altura : "))
 bandera = input("estoy vivo: (true false) ")
 
+
 print("\nEntrada de datos")
 print("----------------------")
 print(f"Mi nombre es: {nombre}")
